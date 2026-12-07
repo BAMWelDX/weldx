@@ -29,7 +29,7 @@ repos:
           - mdformat-config
   # ----- Python formatting -----
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.3
+    rev: v0.17.6
     hooks:
     # Run ruff linter.
     - id: ruff-check
@@ -48,7 +48,7 @@ repos:
       - id: validate-pyproject
   # ----- Jupyter Notebooks -----
   - repo: https://github.com/nbQA-dev/nbQA
-    rev: 1.9.1
+    rev: 1.10.0
     hooks:
       - id: nbqa-black
       - id: nbqa-ruff  # ruff handles isort
@@ -75,7 +75,7 @@ repos:
   # specify the prettier hook twice if we want to format other things and avoid
   # a messy regex.
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: v3.9.10
+    rev: v3.10.2
     hooks:
       - id: prettier
         files: CITATION.cff
